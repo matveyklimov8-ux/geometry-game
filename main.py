@@ -1,5 +1,12 @@
+from geometry import Point, Rectangle
+
+
 def main():
-    print("Geometry Game is running!")
+    point = Point(3, 4)
+    rectangle = Rectangle(Point(0, 0), Point(5, 6))
+    print(point.distance(0, 0))
+    print(point.falls_in_rectangle((0, 0), (5, 6)))
+    print(rectangle.area())
 
 
 if __name__ == "__main__":

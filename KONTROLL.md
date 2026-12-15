@@ -1,6 +1,6 @@
 # CI kontrollimine
 
-Katsed tehti lokaalselt Python 3.12-ga. Iga versiooni puhul käivitati kõigepealt süntaksikontroll ja seejärel rakendus, kui süntaksikontroll õnnestus. GitHub Actionsi tulemused saab kinnitada pärast harude üleslaadimist.
+Katsed tehti lokaalselt Python 3.12-ga. Iga versiooni puhul käivitati kõigepealt süntaksikontroll ja seejärel rakendus, kui süntaksikontroll õnnestus. GitHub Actionsis läbis põhiharu `main` kõik seitse üksustesti (käivitus #1). Süntaksivea katses ebaõnnestus `Check Python syntax` (käivitus #2). Käitusaegse vea katses ebaõnnestus `Run application` (käivitus #3). Loogikavea katses õnnestus töövoog, kuigi programm kuvas pindalaks 9 ja õige tulemus oli 20 (käivitus #4).
 
 | Katse | Oodatav tulemus | Tegelik tulemus lokaalselt | Selgitus |
 |-------|-----------------|----------------------------|----------|

@@ -45,6 +45,14 @@ Install dependencies:
 
     python main.py
 
+## Run the tests
+
+    python -m unittest discover -s tests -v
+
+The additional test `test_area_crossing_both_axes` checks that the area
+is calculated from the differences between the corner coordinates
+when the rectangle crosses both axes.
+
 ## Project status
 
 Under development.

@@ -23,7 +23,7 @@ A graphical user interface will be added using Python Turtle.
 
 Clone the repository:
 
-    git clone REPOSITORY_URL
+    git clone https://github.com/matveyklimov8-ux/geometry-game.git
 
 Open the project directory:
 
@@ -59,4 +59,4 @@ Under development.
 
 ## Author
 
-First name Last name
+Matvei Dvoretskii
